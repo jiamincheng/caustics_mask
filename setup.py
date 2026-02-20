@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = "caustics_frontend"
+package_name = "caustics_mask"
 
 setup(
     name=package_name,
@@ -19,7 +19,7 @@ setup(
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [
-            "caustics_mask_node = caustics_frontend.caustics_mask_node:main",
+            "caustics_mask_node = caustics_mask.caustics_mask_node:main",
         ],
     },
 )
